@@ -12,14 +12,14 @@
 
 ```python
 apoorva = {
-    "degree"    : "B.Tech ECE @ DTU '27 — 2nd Year",
+    "degree"    : "B.Tech CSE @ DTU '29 — 2nd Year",
     "interests" : ["AI/ML", "Web Development", "Full Stack", "Android Development", "Data Science"],
     "currently" : "Building things at the intersection of ML and modern web",
     "fun_fact"  : "I simulate optical fibre sensors in a browser and call it a Tuesday."
 }
 ```
 
-> ECE undergrad who doesn't stay in his lane — I build AI dashboards, ML pipelines, healthcare models, and full-stack web apps with equal enthusiasm. Still in year 2, already shipped projects that matter.
+> CSE undergrad who doesn't stay in his lane — I build AI dashboards, ML pipelines, healthcare models, and full-stack web apps with equal enthusiasm. Still going to start in year 2, already shipped projects that matter.
 
 ---
 
