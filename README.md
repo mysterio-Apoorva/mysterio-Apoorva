@@ -1,5 +1,7 @@
 <div align="center">
-<img src="https://cdn.corenexis.com/files/c/4195122720.webp" width="100%"/>
+
+<!-- BANNER -->
+<img src="https://gemini.google.com/share/d/167Q2p_eEexjMWxhd0ZGzF0Nq0S_U_AYA?usp=sharing" width="100%" alt="Apoorva banner"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apoorva-kumar-jha12092007/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mysterio-Apoorva)
@@ -12,18 +14,26 @@
 
 ```python
 apoorva = {
-    "degree"    : "B.Tech CSE @ DTU '29 — 2nd Year",
-    "interests" : ["AI/ML", "Web Development", "Full Stack", "Android Development", "Data Science"],
-    "currently" : "Building things at the intersection of ML and modern web",
-    "fun_fact"  : "I simulate optical fibre sensors in a browser and call it a Tuesday."
+    "degree"      : "B.Tech CSE @ DTU '29 — 2nd Year",
+    "interests"   : ["AI/ML", "Web Development", "Full Stack", "Android Development", "Data Science"],
+    "currently"   : "Building things at the intersection of ML and modern web",
+    "open_source" : "Sends PRs into the void and occasionally they get merged",
+    "fun_fact"    : "I simulate optical fibre sensors in a browser and call it a Tuesday."
 }
 ```
 
-> CSE undergrad who doesn't stay in his lane — I build AI dashboards, ML pipelines, healthcare models, and full-stack web apps with equal enthusiasm. Still going to start in year 2, already shipped projects that matter.
+> CSE undergrad who doesn't stay in his lane — I build AI dashboards, ML pipelines, healthcare models, security tooling, and full-stack web apps with equal (some might say reckless) enthusiasm. Still going to start in year 2, already shipped projects that matter — and shipped a few PRs into other people's codebases too.
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🛡️ [SentinelAI](https://github.com/mysterio-Apoorva/SentinelAI)
+**AI-powered threat detection / monitoring system** *(confirm exact tagline — placeholder below)*
+Real-time anomaly detection dashboard built to flag suspicious activity before it becomes a headline.
+`Python` `Machine Learning` `Security` `Dashboard`
+
+---
 
 ### 🌊 [AquaSense AI](https://github.com/mysterio-Apoorva/AquaSense-AI)
 **AI-powered water turbidity monitoring simulation using optical fibre principles**
@@ -66,6 +76,16 @@ Personal portfolio site — more about me in one page than a résumé ever could
 
 ---
 
+## 🌱 Open Source Contributions
+
+I don't just live in my own repos — I go poke around other people's codebases too.
+
+- 🔀 Actively opening **pull requests** on external / open-source projects (bug fixes, small features, docs cleanups — whatever needs a hand)
+- 🐛 Down to hunt issues, triage bugs, and contribute fixes on repos outside my own
+- 🤝 If you maintain something and want an extra pair of hands, my inbox (and PR tab) is open
+
+---
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -103,8 +123,9 @@ Personal portfolio site — more about me in one page than a résumé ever could
 
 - 🔭 Working on **AI/ML + Full Stack** projects at DTU
 - 🌱 Deep-diving into **Machine Learning** and **Web Development**
+- 🔀 Actively **opening PRs** and contributing to open-source projects
 - 🤝 Always open to collabs on meaningful software ideas
-- ⚡ ECE undergrad who genuinely enjoys writing code more than anything else
+- ⚡ CSE undergrad who genuinely enjoys writing code more than anything else
 
 ---
 
