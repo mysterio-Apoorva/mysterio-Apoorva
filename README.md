@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="https://gemini.google.com/share/d/167Q2p_eEexjMWxhd0ZGzF0Nq0S_U_AYA?usp=sharing" width="100%" alt="Apoorva banner"/>
+<img src="https://raw.githubusercontent.com/mysterio-Apoorva/mysterio-Apoorva/main/Gemini_Generated_Image_9c9ic99c9ic99c9i.png" width="100%" alt="Apoorva banner"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apoorva-kumar-jha12092007/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mysterio-Apoorva)
